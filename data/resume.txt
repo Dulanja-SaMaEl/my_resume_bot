@@ -1,0 +1,158 @@
+## CONTACT
+Name: Abeysinghe Herath Mudiyanselage Dulanja Pabasara Abeysinghe
+Email: [Your Email]
+Phone: 076 591 7189
+LinkedIn: [Your LinkedIn Link]
+Portfolio: [Your Portfolio Link]
+Location: 316, Sigera Road, Madiwela, Kotte, Sri Lanka
+
+
+## PROFESSIONAL SUMMARY
+A software engineer with hands-on experience in Android (Java), AI fundamentals, and ethical hacking. Skilled in building practical applications, problem-solving, and adapting quickly to new technologies, with a strong focus on secure, real-world software solutions.
+
+
+## PROFESSIONAL EXPERIENCE
+
+### Software Developer / Training Planning Assistant
+Company: R-Pac
+Duration: 2023 – 2024 (Nov)
+
+- Monetization Platform Development: Designed and developed a software solution to optimize overall production using Java and MySQL, resulting in increased efficiency.
+- PHP Web Application Development: Created a PHP-based web application to process timing & planning, delivering increased engagement.
+- Web Application Development for Planning: Built a web application using C#, ASP.NET, and MySQL to streamline planning processes, enabling enhanced decision making.
+- Supported the planning team in coordinating and executing daily production schedules.
+- Assisted in monitoring workflow and ensuring tasks were completed on time.
+- Collaborated with cross-functional teams to streamline planning processes.
+- Maintained and updated planning documentation and reports.
+
+---
+
+### Freelancer
+Platform: Fiverr
+Duration: 2022 – Present
+
+- Web Development: Successfully created and launched multiple WordPress and Shopify sites, demonstrating expertise in content management systems and e-commerce platforms.
+- UI/UX Design: Designed and developed wireframes from client requests, and created accessible, responsive, and functional user interfaces to ensure a seamless user experience across various devices.
+- Customer Service: Provided exceptional customer service, processing over 50 customer orders and payments per shift in a timely and friendly manner.
+- Digital Marketing: Contributed to SEO and digital marketing projects, assisting in the development and implementation of strategies to drive brand awareness and engagement.
+- Social Media Management: Created and managed social media content, resulting in increased brand visibility and audience engagement.
+
+---
+
+### Web Developer – Colombo Law Society Web Application
+Type: Freelance / Client Project
+
+- Designed and developed a full-featured web application for the Colombo Law Society, including membership management, payment handling, and notification features.
+- Implemented user authentication, admin dashboards, and subscription renewal flows.
+
+---
+
+### Android App Developer – Personal Health & Fitness App
+Type: Personal Project
+
+- Designed a user-level Android app focused on physical fitness tracking and supplement browsing.
+- Integrated the PayHere payment gateway for secure supplement purchases.
+- Included features like workout tracking, product catalog, and order history.
+
+---
+
+### Android App Developer – Heavy Machinery Rental App
+Type: Client Project
+
+- Developed a user-level Android app that allows individuals to browse and rent heavy machinery.
+- Integrated the PayHere payment gateway to handle rental payments.
+- Included features like equipment listings, rental request forms, and payment confirmation.
+
+
+## EDUCATION
+
+### Bachelor of Science (Hons) in Software Engineering
+Institution: Birmingham City University – UK (via Java Institute for Advanced Technology)
+Year: 2025
+Status: Degree completed – Final transcript pending
+
+### G.C.E. (A/L)
+Institution: Maliyadeva College
+Year: 2021
+Subjects & Results:
+  - Combined Maths: S
+  - Physics: S
+  - ICT: C
+  - English: B
+
+### G.C.E. (O/L)
+Institution: Maliyadeva College
+Year: 2018
+
+
+## SKILLS
+
+### Programming Languages & Frameworks
+- C#, .NET, Java, PHP, JavaScript, HTML, CSS, SQL
+- Node.js, Express, React, jQuery, React Native
+- Python, Flutter, Arduino
+- MongoDB, Firebase, SQLite
+- Laravel, Spring Boot, Android
+
+### Website Builders
+- WordPress, Shopify, WooCommerce
+
+### CSS Frameworks
+- Bootstrap, Tailwind CSS, Semantic UI
+
+### IDEs & Tools
+- Visual Studio, NetBeans, Android Studio, IntelliJ IDEA, Arduino IDE, VS Code
+
+
+## EXTRA SKILLS
+
+### Artificial Intelligence
+- Practical knowledge of AI fundamentals including machine learning concepts, data preprocessing, and model evaluation.
+- Familiar with supervised and unsupervised learning techniques and their real-world applications.
+- Hands-on experience using Python-based AI/ML libraries (NumPy, Pandas, Scikit-learn) for data analysis and model development.
+- Understanding of ethical considerations in AI, including data privacy, bias, and responsible AI usage.
+
+### Ethical Hacking
+- Knowledge of ethical hacking principles, cybersecurity fundamentals, and penetration testing methodologies.
+- Familiar with common security vulnerabilities (OWASP Top 10) and basic exploitation techniques.
+- Understanding of network security, system vulnerabilities, and risk assessment.
+- Awareness of legal and ethical guidelines in cybersecurity and penetration testing.
+
+
+## LANGUAGES
+- Sinhala
+- English
+
+
+## EXTRA-CURRICULAR ACTIVITIES
+- Senior Prefect – Maliyadeva College, 2019–2020
+- School Cadet Corps Member – 2015–2021
+- Participated in 3 Assessment Camps
+- Participated in 2 Herman Loos Challenge Trophy Camps
+- All-Island Western Music Choir Competition – First Place
+
+
+## PERSONAL DETAILS
+Full Name: Abeysinghe Herath Mudiyanselage Dulanja Pabasara Abeysinghe
+Age: 23 years
+Birthday: 22/09/2002
+Gender: Male
+Residence: 316, Sigera Road, Madiwela, Kotte
+Nationality: Sri Lankan
+Marital Status: Single
+
+
+## REFEREES
+
+### Uditha Wijerathne
+Title: Chief Operating Officer
+Company: Star Packaging (Pvt) Ltd.
+Qualifications: B.SC(Eng.)Hons, ACMA, CGMA, ACCA(Affiliate), MBA(PIM-SJP), AMIESL
+Phone: +94 76 386 9455
+Email: uditha@starpackaging.lk
+
+### Kunchana Samarakoon
+Title: Attorney-at-law
+Qualifications: MBA (University of Bedfordshire – UK), LL.M (University of Staffordshire – UK), LL.B (Hons.) (Sri Lanka)
+Phone: +94 71 192 3531
+Email: kunchana1993@gmail.com

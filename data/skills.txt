@@ -1,0 +1,135 @@
+================================================================================
+  SKILLS -- Dulanja Pabasara Abeysinghe
+  Full Stack Software Engineer | AI/ML Content Creator | Ethical Hacking Learner
+================================================================================
+
+Last Updated: 2025
+Contact: 076 591 7189 | Location: Kotte, Sri Lanka
+
+--------------------------------------------------------------------------------
+  PROGRAMMING LANGUAGES
+--------------------------------------------------------------------------------
+
+  Language         Proficiency     Primary Use
+  -------------------------------------------------------
+  Java             ############    Android development, backend systems
+  C#               ############    .NET applications, enterprise software
+  PHP              ############    Web applications, server-side scripting
+  JavaScript       ############    Frontend, Node.js, full-stack
+  Python           ########....    AI/ML, scripting, data analysis
+  HTML & CSS       ############    Web structure and styling
+  SQL              ############    Relational database management
+  Dart (Flutter)   ######......    Cross-platform mobile development
+  C (Arduino)      ####........    Embedded / IoT systems
+
+--------------------------------------------------------------------------------
+  FRAMEWORKS & LIBRARIES
+--------------------------------------------------------------------------------
+
+  Web Frameworks:
+    * Node.js & Express        -- RESTful API development, server-side JS
+    * React & React Native     -- Component-based UI, cross-platform mobile
+    * jQuery                   -- DOM manipulation, AJAX
+    * Laravel                  -- PHP MVC framework for robust web apps
+    * Spring Boot              -- Java enterprise-grade backend services
+    * ASP.NET / .NET           -- C# web and enterprise application framework
+
+  Mobile:
+    * Android SDK (Java)       -- Native Android application development
+    * Flutter (Dart)           -- Cross-platform iOS & Android apps
+    * React Native             -- JavaScript-based cross-platform mobile
+
+  Embedded & IoT:
+    * Arduino                  -- Microcontroller programming, IoT prototyping
+
+--------------------------------------------------------------------------------
+  DATABASES
+--------------------------------------------------------------------------------
+
+  Database         Type            Use Case
+  ---------------------------------------------------------------
+  MySQL            Relational      Enterprise apps, web backends
+  SQL Server       Relational      .NET / C# enterprise solutions
+  SQLite           Relational      Mobile app local storage
+  MongoDB          NoSQL           Flexible document-based data storage
+  Firebase         NoSQL / BaaS    Real-time apps, authentication, hosting
+
+--------------------------------------------------------------------------------
+  CSS FRAMEWORKS & UI TOOLS
+--------------------------------------------------------------------------------
+
+  * Bootstrap       -- Rapid responsive layout development
+  * Tailwind CSS    -- Utility-first, highly customizable styling
+  * Semantic UI     -- Human-friendly HTML component library
+
+--------------------------------------------------------------------------------
+  WEBSITE BUILDERS & CMS PLATFORMS
+--------------------------------------------------------------------------------
+
+  * WordPress       -- Blogs, portfolios, business websites
+  * Shopify         -- E-commerce store development and customization
+  * WooCommerce     -- WordPress-integrated e-commerce solutions
+
+--------------------------------------------------------------------------------
+  DEVELOPMENT TOOLS & IDEs
+--------------------------------------------------------------------------------
+
+  * Visual Studio       -- C#, .NET, ASP.NET development
+  * VS Code             -- Primary multi-language code editor
+  * IntelliJ IDEA       -- Java, Spring Boot, Kotlin development
+  * Android Studio      -- Native Android development
+  * NetBeans            -- Java desktop and web applications
+  * Arduino IDE         -- Embedded systems / IoT programming
+
+--------------------------------------------------------------------------------
+  ARTIFICIAL INTELLIGENCE & MACHINE LEARNING
+--------------------------------------------------------------------------------
+
+  Concepts & Theory:
+    * Machine learning fundamentals (supervised, unsupervised learning)
+    * Data preprocessing and feature engineering
+    * Model evaluation and performance metrics
+    * Ethical AI principles: data privacy, bias mitigation, responsible usage
+
+  Practical Tools & Libraries:
+    * NumPy           -- Numerical computation and array operations
+    * Pandas          -- Data manipulation and analysis
+    * Scikit-learn    -- Classical ML algorithms and model pipelines
+    * Python          -- Primary language for AI/ML workflows
+
+  Content Creation:
+    * Creating educational AI/ML content for public audiences
+    * Simplifying complex ML concepts for beginner and intermediate learners
+
+--------------------------------------------------------------------------------
+  CYBERSECURITY & ETHICAL HACKING
+--------------------------------------------------------------------------------
+
+  * Knowledge of ethical hacking principles and penetration testing methodology
+  * Familiarity with OWASP Top 10 vulnerabilities
+  * Understanding of network security and system vulnerability assessment
+  * Risk assessment and security auditing fundamentals
+  * Awareness of legal and ethical frameworks in cybersecurity
+
+--------------------------------------------------------------------------------
+  SOFT SKILLS & PROFESSIONAL COMPETENCIES
+--------------------------------------------------------------------------------
+
+  * Problem-Solving        -- Systematic debugging and solution design
+  * Communication          -- Client liaison, documentation, team collaboration
+  * Project Management     -- Deadline management, cross-functional coordination
+  * Adaptability           -- Rapid acquisition of new technologies
+  * Leadership             -- Experience as Senior Prefect; team coordination
+  * Attention to Detail    -- Code quality, UI precision, documentation accuracy
+  * Customer Service       -- Freelance client management, order processing
+
+--------------------------------------------------------------------------------
+  LANGUAGES
+--------------------------------------------------------------------------------
+
+  * Sinhala    -- Native / Full Professional Proficiency
+  * English    -- Professional Working Proficiency
+
+--------------------------------------------------------------------------------
+  END OF SKILLS FILE
+================================================================================

@@ -1,0 +1,164 @@
+================================================================================
+  PROJECTS -- Dulanja Pabasara Abeysinghe
+  Full Stack Software Engineer | AI/ML Enthusiast | Ethical Hacking Learner
+================================================================================
+
+Last Updated: 2025
+Contact: 076 591 7189 | Location: Kotte, Sri Lanka
+
+--------------------------------------------------------------------------------
+  PROFESSIONAL PROJECTS
+--------------------------------------------------------------------------------
+
+[01] MONETIZATION PLATFORM -- R-Pac (2023-2024)
+-------------------------------------------------
+  Type        : Enterprise Software
+  Tech Stack  : Java, MySQL
+  Role        : Lead Developer
+  Description :
+    Designed and developed a software solution to optimize overall production
+    output at R-Pac. The platform provided real-time monitoring of production
+    metrics, enabling management to identify inefficiencies and take corrective
+    action swiftly. Resulted in measurable improvements in operational
+    efficiency across departments.
+
+  Key Features:
+    * Real-time production monitoring dashboard
+    * Data-driven efficiency reports
+    * MySQL-backed persistent storage
+    * Role-based access for management and floor staff
+
+--------------------------------------------------------------------------------
+
+[02] PHP TIMING & PLANNING WEB APPLICATION -- R-Pac (2023-2024)
+----------------------------------------------------------------
+  Type        : Internal Web Application
+  Tech Stack  : PHP, MySQL, HTML, CSS
+  Role        : Developer
+  Description :
+    Developed a PHP-based web application to handle production timing and
+    planning workflows. The application streamlined scheduling operations,
+    delivered increased team engagement, and reduced manual planning overhead.
+
+  Key Features:
+    * Schedule management and visualization
+    * Real-time task tracking
+    * Reporting and export capabilities
+
+--------------------------------------------------------------------------------
+
+[03] PLANNING WEB APPLICATION -- R-Pac (2023-2024)
+----------------------------------------------------
+  Type        : Internal Web Application
+  Tech Stack  : C#, ASP.NET, MySQL
+  Role        : Developer
+  Description :
+    Built a comprehensive web application to streamline production planning
+    processes. Enhanced decision-making capabilities for the planning team
+    through better data visibility, automated workflows, and collaborative
+    tooling.
+
+  Key Features:
+    * Workflow automation for planning tasks
+    * Cross-departmental collaboration tools
+    * Documentation and report management
+    * Decision-support dashboards
+
+--------------------------------------------------------------------------------
+
+[04] COLOMBO LAW SOCIETY WEB APPLICATION -- Freelance Client Project
+---------------------------------------------------------------------
+  Type        : Full-Featured Web Application
+  Tech Stack  : (Full Stack -- Web Technologies)
+  Role        : Lead Full Stack Developer
+  Description :
+    Designed and developed a full-featured web application for the Colombo
+    Law Society. The system manages memberships, handles payments, and delivers
+    automated notifications to members. Includes a robust admin portal for
+    society management.
+
+  Key Features:
+    * Membership registration and management
+    * Payment handling and subscription renewal flows
+    * User authentication and access control
+    * Admin dashboard with analytics
+    * Automated notification system
+
+--------------------------------------------------------------------------------
+
+  PERSONAL PROJECTS
+--------------------------------------------------------------------------------
+
+[05] HEALTH & FITNESS ANDROID APPLICATION -- Personal Project
+--------------------------------------------------------------
+  Type        : Android Mobile Application
+  Tech Stack  : Java, Android SDK, PayHere Payment Gateway
+  Role        : Solo Developer & Designer
+  Description :
+    Designed and built a user-facing Android application focused on physical
+    fitness tracking and supplement browsing. Integrated PayHere for secure
+    in-app purchases, providing a seamless e-commerce experience within a
+    health and wellness context.
+
+  Key Features:
+    * Workout tracking and progress logging
+    * Supplement product catalog
+    * Order history and management
+    * PayHere payment gateway integration
+    * Clean, user-friendly UI/UX
+
+--------------------------------------------------------------------------------
+
+[06] HEAVY MACHINERY RENTAL ANDROID APPLICATION -- Client Project
+------------------------------------------------------------------
+  Type        : Android Mobile Application
+  Tech Stack  : Java, Android SDK, PayHere Payment Gateway
+  Role        : Lead Android Developer
+  Description :
+    Developed a user-facing Android application enabling individuals and
+    businesses to browse and rent heavy machinery. The app handles the full
+    rental lifecycle from browsing to payment confirmation.
+
+  Key Features:
+    * Equipment listings with detailed specs
+    * Rental request and booking forms
+    * PayHere payment gateway for secure transactions
+    * Rental payment confirmation and history
+    * Admin-side equipment management
+
+--------------------------------------------------------------------------------
+
+  FREELANCE PROJECTS (Fiverr -- 2022 to Present)
+--------------------------------------------------------------------------------
+
+[07] WORDPRESS & SHOPIFY WEBSITES -- Multiple Clients
+------------------------------------------------------
+  Type        : E-Commerce & CMS Websites
+  Tech Stack  : WordPress, Shopify, WooCommerce, Elementor, HTML, CSS
+  Description :
+    Successfully created and launched multiple WordPress and Shopify websites
+    for international clients. Projects ranged from portfolio sites to
+    full e-commerce stores with payment integrations, inventory management,
+    and SEO optimization.
+
+[08] UI/UX DESIGN & WIREFRAMING -- Multiple Clients
+----------------------------------------------------
+  Type        : Design Projects
+  Tools       : Figma, Adobe XD, Bootstrap, Tailwind CSS
+  Description :
+    Designed wireframes from client specifications and translated them into
+    accessible, responsive, and functional user interfaces. Ensured seamless
+    user experience across desktop, tablet, and mobile devices.
+
+[09] DIGITAL MARKETING & SEO -- Multiple Clients
+-------------------------------------------------
+  Type        : Digital Marketing
+  Description :
+    Contributed to SEO and digital marketing strategies for various clients.
+    Assisted in content creation, keyword research, on-page optimization, and
+    social media management to increase brand visibility and audience
+    engagement.
+
+--------------------------------------------------------------------------------
+  END OF PROJECTS FILE
+================================================================================

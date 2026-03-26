@@ -1,0 +1,254 @@
+================================================================================
+  BLOG POSTS -- Dulanja Pabasara Abeysinghe
+  Full Stack Software Engineer | AI/ML Content Creator | Ethical Hacking Learner
+================================================================================
+
+Last Updated: 2025
+Contact: 076 591 7189 | Location: Kotte, Sri Lanka
+
+  These are original blog post drafts covering topics in software engineering,
+  AI/ML, cybersecurity, and the developer experience. Written for a professional
+  audience with varying levels of technical background.
+
+--------------------------------------------------------------------------------
+
+
+  POST #01
+  -----------------------------------------------------------------------------
+  Title    : Why Every Developer Should Learn the Basics of Ethical Hacking
+  Category : Cybersecurity / Developer Growth
+  Tags     : ethical hacking, cybersecurity, OWASP, secure coding, developers
+  -----------------------------------------------------------------------------
+
+  When I tell people I am learning ethical hacking alongside software
+  engineering, I often get a puzzled look. "Aren't those different fields"
+  they ask. And in a sense, they are. But the more I learn, the more I believe
+  every software developer should have at least a foundational understanding
+  of how systems are attacked.
+
+  Here is why.
+
+  The Cost of Ignorance
+  ---------------------
+  Security vulnerabilities are not exotic edge cases. They are everywhere.
+  SQL injection, cross-site scripting (XSS), broken authentication -- the OWASP
+  Top 10 has been publishing the most critical web application security risks
+  for years, and many of the same vulnerabilities appear year after year.
+  Why Because developers are not building these weaknesses in on purpose.
+  They simply do not know what they look like from the outside.
+
+  Seeing Through the Attacker's Eyes
+  -----------------------------------
+  When you learn ethical hacking, you begin to see your own code differently.
+  A login form is no longer just a UX element -- it is a potential attack
+  surface. An API endpoint is no longer just a data pipe -- it is a door that
+  needs a lock. This perspective shift does not slow you down. It makes you
+  build better.
+
+  Where to Begin
+  --------------
+  You do not need to become a penetration tester. Start with:
+    1. The OWASP Top 10 -- read it, understand it, test your own apps against it.
+    2. Basic network concepts -- understanding TCP/IP, DNS, HTTP/HTTPS at a
+       deeper level will reveal vulnerabilities you never noticed.
+    3. Tools like Burp Suite or OWASP ZAP -- use them on applications you own
+       and have permission to test.
+    4. TryHackMe or Hack The Box -- structured, legal environments to practice.
+
+  Always Within the Law
+  ---------------------
+  Ethical hacking is, by definition, ethical. You operate with permission, you
+  document everything, and you disclose responsibly. The moment you step outside
+  those boundaries, it is no longer ethical hacking -- it is a crime. This is a
+  line I take seriously.
+
+  Closing Thought
+  ---------------
+  Security is not someone else's problem. If you write code, you are building
+  something that real people will trust. Earn that trust by understanding how
+  it can be broken -- and building systems that hold.
+
+  -----------------------------------------------------------------------------
+
+
+  POST #02
+  -----------------------------------------------------------------------------
+  Title    : From Java to Flutter: My Experience Crossing the Mobile Dev Divide
+  Category : Mobile Development / Personal Experience
+  Tags     : Android, Flutter, Java, Dart, mobile development, cross-platform
+  -----------------------------------------------------------------------------
+
+  I started mobile development the traditional way -- native Android with Java.
+  I built my first apps using Android Studio, wrangled XML layouts, and learned
+  to love and hate the Android lifecycle in equal measure. It worked. My apps
+  ran well, and I understood deeply how the platform functioned.
+
+  Then I picked up Flutter.
+
+  The Paradigm Shift
+  ------------------
+  Moving from Java/Android to Flutter/Dart is not just a language change.
+  It is a completely different philosophy of building UI. In native Android,
+  you describe your UI in XML and wire it up in Java. In Flutter, everything
+  is a widget -- UI is code. At first, this felt strange. After a few weeks,
+  it felt like freedom.
+
+  What Flutter Does Better
+  -------------------------
+  * One codebase for iOS and Android -- this is enormous for solo developers
+    and small teams.
+  * Hot reload -- see changes instantly without rebuilding. This alone
+    transformed my development speed.
+  * Rich widget library -- building complex, beautiful UIs is genuinely fast.
+  * Strong community growth -- the ecosystem has matured rapidly.
+
+  What Native Android Still Wins
+  --------------------------------
+  * Deep platform integration -- accessing hardware features, background
+    services, and platform-specific APIs is still more reliable in native.
+  * Performance for complex applications -- for heavyweight applications,
+    native still has an edge.
+  * Familiarity for Android-specific teams -- if your team already knows
+    Android deeply, the switch has real cost.
+
+  My Recommendation
+  -----------------
+  Learn both. Native Android gives you a deep understanding of the platform.
+  Flutter gives you speed and cross-platform reach. For most projects I take
+  on today, Flutter is my first choice. But understanding native development
+  makes me a better Flutter developer -- because I know what is happening
+  beneath the abstraction.
+
+  -----------------------------------------------------------------------------
+
+
+  POST #03
+  -----------------------------------------------------------------------------
+  Title    : Machine Learning Is Not Magic: A Practical Introduction for
+             Software Developers
+  Category : Artificial Intelligence / Machine Learning
+  Tags     : machine learning, AI, Python, scikit-learn, developers, beginners
+  -----------------------------------------------------------------------------
+
+  There is a mythology around machine learning that I want to dismantle.
+  It is often portrayed as either a mysterious black box or an impending
+  superintelligence. Neither is useful. What machine learning actually is --
+  at its core -- is statistics applied to data, at scale. And as a software
+  developer, you already have most of the tools you need to understand it.
+
+  What Machine Learning Actually Is
+  -----------------------------------
+  At its simplest: machine learning is the process of training a mathematical
+  model to make predictions or decisions based on data, rather than explicit
+  rules programmed by a human.
+
+  Instead of writing:
+    IF temperature > 38 THEN flag_as_fever = true
+
+  A machine learning model learns this boundary from thousands of examples
+  of temperatures and outcomes. The model finds the pattern. You provide
+  the data and the framework.
+
+  The Three Core Steps
+  ---------------------
+  1. Data Preparation
+     Most of the real work is here. Collecting, cleaning, and transforming
+     data into a format a model can use. Libraries like Pandas and NumPy
+     are your primary tools.
+
+  2. Model Training
+     Selecting an appropriate algorithm and fitting it to your prepared data.
+     Scikit-learn makes this approachable -- in many cases, training a model
+     is a single function call.
+
+  3. Evaluation
+     Measuring how well your model performs on data it has not seen before.
+     Key metrics include accuracy, precision, recall, and F1-score -- the
+     right metric depends on your problem.
+
+  Where Developers Get Stuck
+  ---------------------------
+  The biggest mistake developers make when entering ML is skipping data
+  preparation and jumping straight to model selection. In practice,
+  80% of ML work is data work. A great model on poor data produces
+  poor results. Always.
+
+  A Simple Starting Point
+  -----------------------
+  pip install numpy pandas scikit-learn
+
+  Load a dataset (start with a clean public dataset from Kaggle or
+  Scikit-learn's built-in datasets), explore it with Pandas, train a
+  simple classifier, and evaluate it. That first successful model --
+  even if it only classifies iris flowers -- changes how you think
+  about software.
+
+  Closing Thought
+  ---------------
+  Machine learning is a tool. Like any tool, it is powerful in the right
+  hands and dangerous in uninformed ones. Learn it deliberately. Understand
+  its limits. Build responsibly.
+
+  -----------------------------------------------------------------------------
+
+
+  POST #04
+  -----------------------------------------------------------------------------
+  Title    : Freelancing as a Developer: Lessons from 3 Years on Fiverr
+  Category : Career / Freelancing
+  Tags     : freelancing, Fiverr, developer, client work, career, lessons
+  -----------------------------------------------------------------------------
+
+  I have been freelancing as a software developer since 2022, primarily
+  through Fiverr. In that time I have built WordPress sites, Shopify stores,
+  Android applications, and full web platforms for clients ranging from
+  individual entrepreneurs to law societies. Here is what I have actually
+  learned.
+
+  Lesson 1: Communication Is a Technical Skill
+  ---------------------------------------------
+  The most technically skilled developer I know lost clients because of
+  poor communication. As a freelancer, your client cannot see your code.
+  What they see is your responsiveness, your clarity, and your ability to
+  explain progress in language they understand. Treat communication as
+  seriously as code quality.
+
+  Lesson 2: Scope Creep Will Destroy You
+  ----------------------------------------
+  Define the deliverable precisely before you start. What is included.
+  What is not included. What constitutes a revision versus a new feature.
+  Clients are not always trying to take advantage of you -- but without
+  boundaries, projects expand naturally and unpaid. A clear brief protects
+  both parties.
+
+  Lesson 3: Your Portfolio Is Your Resume
+  ----------------------------------------
+  On Fiverr, reviews and portfolio samples do more to win work than any
+  description you write. Every project is an opportunity to document your
+  work: before and after screenshots, brief case study notes, client
+  outcomes. Build this habit early.
+
+  Lesson 4: Price Your Work Properly
+  ------------------------------------
+  Early on, I underpriced. I thought low prices would attract clients.
+  They attracted clients who expected unlimited revisions for nothing.
+  Price your work at what it is worth. Clients who value quality will
+  pay for it. Clients who do not are not your clients.
+
+  Lesson 5: Deliver. Always.
+  ---------------------------
+  In three years, I have never missed a delivery. Not once. If I am at
+  risk of missing a deadline, I communicate early and deliver a partial
+  result rather than silence. Reliability is the rarest skill in
+  freelancing. It is also the most valuable.
+
+  Final Thought
+  -------------
+  Freelancing is not a fallback. Done well, it is a legitimate, rewarding,
+  and commercially viable career path. It requires discipline, communication,
+  and continuous improvement of your craft. For a developer who is willing
+  to invest in all three, the opportunity is real.
+
+--------------------------------------------------------------------------------
+  END OF BLOG POSTS FILE
+================================================================================

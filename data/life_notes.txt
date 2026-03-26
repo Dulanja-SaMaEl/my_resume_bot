@@ -1,0 +1,159 @@
+================================================================================
+  LIFE NOTES -- Dulanja Pabasara Abeysinghe
+  Personal Reflections | Growth | Lessons | Aspirations
+================================================================================
+
+  "Discipline is the bridge between goals and accomplishment."
+
+  Name       : Abeysinghe Herath Mudiyanselage Dulanja Pabasara Abeysinghe
+  Born       : 22 September 2002 | Age: 23
+  Location   : 316, Sigera Road, Madiwela, Kotte, Sri Lanka
+  Nationality: Sri Lankan
+
+--------------------------------------------------------------------------------
+  WHO I AM
+--------------------------------------------------------------------------------
+
+  I am a 23-year-old software engineer from Sri Lanka. I graduated with a
+  BSc (Hons) in Software Engineering from Birmingham City University in 2025,
+  delivered through the Java Institute for Advanced Technology in Colombo.
+
+  My professional life spans software development, AI/ML content creation,
+  and a growing commitment to cybersecurity and ethical hacking. I have worked
+  in industry, built products for clients around the world through freelancing,
+  and developed personal projects that reflect the kind of engineer I am
+  working to become.
+
+  But I am more than my work. I was a Senior Prefect. I spent six years in
+  the school cadet corps. I competed -- and won -- in a national choir
+  competition. I believe that the breadth of who you are makes you a better
+  engineer, not a distracted one.
+
+--------------------------------------------------------------------------------
+  WHERE I COME FROM
+--------------------------------------------------------------------------------
+
+  I grew up and studied at Maliyadeva College, where I sat my O/Ls in 2018
+  and A/Ls in 2021. Those years shaped me in ways I did not fully appreciate
+  at the time. Being a cadet meant early mornings, physical challenge, and
+  learning to function under pressure. Being a prefect meant responsibility
+  for others -- not just myself.
+
+  I carried those lessons into university, and then into work.
+
+  At R-Pac, I learned what it means to build software that is used every day
+  by real people with real pressures. It is a different experience from
+  university projects. The stakes are different. The feedback is immediate.
+  The tolerance for failure is lower.
+
+  Freelancing taught me about the market. About clients. About what people
+  actually need versus what they think they need. About how communication
+  and delivery matter as much as technical skill.
+
+--------------------------------------------------------------------------------
+  THINGS I BELIEVE DEEPLY
+--------------------------------------------------------------------------------
+
+  On Work:
+    Hard work compounds. The developer who ships consistently, learns
+    continuously, and communicates clearly will always outpace the one who
+    relies on raw talent alone.
+
+  On Learning:
+    The moment I believe I know enough, I have already fallen behind.
+    There is always a better algorithm, a more elegant architecture,
+    a more secure implementation. Curiosity is a professional obligation.
+
+  On Integrity:
+    I do not take shortcuts that compromise quality or trust. A system
+    that appears to work is not the same as a system that works. A client
+    who appears satisfied is not the same as a client who is genuinely served.
+
+  On Security:
+    Insecure software is harmful software. I study ethical hacking not to
+    exploit, but to protect. Every line of code I write is a potential
+    target. I want to be the person who builds things that hold.
+
+  On AI:
+    AI is a tool -- a powerful, consequential, and not fully understood tool.
+    I engage with it seriously because its implications are serious.
+    Building AI literacy in others, through content and education, is one
+    of the most useful things I can contribute right now.
+
+--------------------------------------------------------------------------------
+  THINGS I AM PROUD OF
+--------------------------------------------------------------------------------
+
+  * Completing a BSc (Hons) in Software Engineering at 22 years old.
+  * Building and delivering real software to real clients -- systems that are
+    in use today.
+  * Six years of committed service in the school cadet corps, including three
+    assessment camps and two Herman Loos Challenge Trophy camps.
+  * Serving as Senior Prefect of Maliyadeva College -- being trusted with that
+    responsibility means something to me.
+  * First place in the All-Island Western Music Choir Competition. That one
+    surprised people. It does not surprise me -- I believe in showing up fully,
+    regardless of the domain.
+  * Holding the same integrity in freelancing that I hold in every other area.
+    Zero missed deliveries. Every client served.
+
+--------------------------------------------------------------------------------
+  THINGS I AM WORKING ON
+--------------------------------------------------------------------------------
+
+  Professionally:
+    * Deepening my knowledge of AI/ML -- moving beyond fundamentals into
+      model architecture, deployment, and real-world applications.
+    * Building a structured path through ethical hacking -- OWASP, network
+      security, penetration testing methodology.
+    * Growing my presence as an AI/ML content creator -- making these topics
+      genuinely accessible to a wider audience.
+    * Contributing to open source projects that align with my values.
+
+  Personally:
+    * Reading more -- technology changes fast; ideas change slowly.
+      Understanding the deeper ideas behind the tools matters.
+    * Building financial discipline alongside technical discipline.
+    * Staying physically active -- the cadet years taught me that the mind
+      works better when the body is maintained.
+
+--------------------------------------------------------------------------------
+  WHERE I AM GOING
+--------------------------------------------------------------------------------
+
+  My ambitions are not modest. I want to be a world-class software engineer.
+  Not in aspiration only -- in practice, in output, in the systems I build and
+  the problems I solve. I want to work on things that matter: secure systems,
+  ethical AI, technology that genuinely improves lives.
+
+  I am Sri Lankan, and I am proud of that. I also know that geography should
+  not limit what I build or who I serve. The best software travels. Ideas
+  travel. I intend to be part of that movement -- from Sri Lanka, and for the
+  world.
+
+  Short-term (1-2 years):
+    * Secure a senior engineering role or meaningful collaborative project
+      in AI, security, or full-stack development.
+    * Launch a structured content platform around AI/ML education.
+    * Achieve a recognised cybersecurity certification.
+
+  Long-term (3-5 years):
+    * Lead engineering teams on products I believe in.
+    * Make a measurable contribution to the technology landscape in Sri Lanka.
+    * Build something -- a product, a platform, a community -- that outlasts
+      any single role or engagement.
+
+--------------------------------------------------------------------------------
+  A NOTE ON THESE NOTES
+--------------------------------------------------------------------------------
+
+  These are honest reflections, not a polished brand statement. I write them
+  as a record of where I stand today -- so that when I return to this file
+  in a year or five years, I can see how far I have come, and whether I have
+  stayed true to the things I say I believe.
+
+  Accountability requires documentation. This is mine.
+
+--------------------------------------------------------------------------------
+  END OF LIFE NOTES
+================================================================================
