@@ -1,11 +1,13 @@
 streamlit>=1.40.0
+markdown>=3.5.0
+groq>=0.11.0
+google-genai>=1.0.0
+requests>=2.30.0
+python-dotenv>=1.0.0
 langchain>=0.3.0
 langchain-core>=0.3.0
 langchain-groq>=1.0.0
 langchain-huggingface>=1.0.0
 langchain-pinecone>=0.2.0
 sentence-transformers>=3.0.0
-google-genai>=1.0.0
 pinecone-client>=5.0.0
-python-dotenv>=1.0.0
-requests>=2.30.0

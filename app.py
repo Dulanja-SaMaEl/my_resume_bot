@@ -2,7 +2,10 @@ import os
 import re
 import html
 import requests
-import markdown
+try:
+    import markdown
+except ImportError:
+    markdown = None
 import streamlit as st
 from typing import Tuple
 from dotenv import load_dotenv
@@ -289,10 +292,12 @@ def md_to_html(text: str) -> str:
                 out.append("")
         out.append(line)
         prev_item = is_item
-    try:
-        return markdown.markdown("\n".join(out), extensions=["extra", "tables", "fenced_code", "sane_lists"])
-    except Exception:
-        return html.escape(text)
+    if markdown is not None:
+        try:
+            return markdown.markdown("\n".join(out), extensions=["extra", "tables", "fenced_code", "sane_lists"])
+        except Exception:
+            pass
+    return html.escape(text).replace("\n", "<br>")
 
 
 def user_html(text: str) -> str:
