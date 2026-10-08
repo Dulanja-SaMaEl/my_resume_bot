@@ -1,158 +1,96 @@
-## CONTACT
-Name: Abeysinghe Herath Mudiyanselage Dulanja Pabasara Abeysinghe
-Email: [Your Email]
-Phone: 076 591 7189
-LinkedIn: [Your LinkedIn Link]
-Portfolio: [Your Portfolio Link]
-Location: 316, Sigera Road, Madiwela, Kotte, Sri Lanka
-
+# DULANJA ABEYSINGHE
+Software Engineer — Backend & Full-Stack Development
+Kurunegala, Sri Lanka | +94 76 591 7189 | dulanja150abeysinghe@gmail.com
+LinkedIn: linkedin.com/in/dulanja-abeysinghe | GitHub: github.com/Dulanja-SaMaEl | Portfolio: https://github.com/Dulanja-SaMaEl
 
 ## PROFESSIONAL SUMMARY
-A software engineer with hands-on experience in Android (Java), AI fundamentals, and ethical hacking. Skilled in building practical applications, problem-solving, and adapting quickly to new technologies, with a strong focus on secure, real-world software solutions.
+Software Engineer with hands-on experience across Java/Jakarta EE, Laravel/PHP, and Node.js/TypeScript, spanning enterprise multi-tier applications, ERP/POS platforms, high-concurrency backend services, and on-site healthcare/laboratory information systems support across multiple hospital sites. Strong in system design for asynchronous, event-driven architectures (JMS/MDB, Redis-backed queues, Kafka, RabbitMQ, SAGA), distributed locking, idempotent transaction handling, Redis caching strategies, and database indexing and query optimization. Has delivered freelance full-stack platforms across e-commerce, distribution, and logistics domains, and built applied AI tooling including a retrieval-augmented recruiter assistant and a local Sinhala-English speech-to-text system.
 
+## TECHNICAL SKILLS
+- Languages: Java, TypeScript, JavaScript, PHP, Python, C#, SQL
+- Backend & Frameworks: Spring Boot, Jakarta EE (EJB, JAX-RS, JMS), Laravel, Node.js, Fastify, ASP.NET
+- Frontend: React, Next.js, JSF, Blade, Tailwind CSS, Bootstrap
+- Databases & Optimization: MySQL, PostgreSQL, MongoDB, Firebase, SQLite; indexing strategies, query optimization
+- Messaging & Distributed Systems: Kafka, RabbitMQ, JMS / Message-Driven Beans, BullMQ, SAGA pattern, idempotency, distributed locking (Redlock), asynchronous & event-driven processing
+- Caching (Redis): cache-aside, TTL, LRU/LFU eviction policies, leases, two-tier (near) caching, sharding
+- Cloud & DevOps: Docker, Payara Server, Vercel, Prometheus, Grafana
+- Security: Laravel Sanctum, JWT, PostgreSQL Row-Level Security, RBAC, API authentication & authorization
+- AI & Automation: LangChain, RAG pipelines, HuggingFace Embeddings, Pinecone, Groq/LLM inference, Faster-Whisper, Selenium browser automation
+- Architecture & Practices: System design, microservices, Domain-Driven Design, enterprise EAR architecture, REST API design, concurrency control, transaction integrity
 
 ## PROFESSIONAL EXPERIENCE
 
-### Software Developer / Training Planning Assistant
-Company: R-Pac
-Duration: 2023 – 2024 (Nov)
+### Junior Software Engineer — Biotech Software Solutions
+Aug 2026 – Present
+- Deliver on-site engineering support for hospital Laboratory Information Systems (LIS) across multiple facilities (Peradeniya, Ragama, Kurunegala, Dambadeniya, Suwahas Medical, Safemedicare), performing codebase/structural reviews, system updates, and requirements gathering for upcoming development.
+- Lead ongoing development of a Pharmacy Management System, building a new integration pathway for Outpatient Department (OPD) additions and continuously shipping new features.
+- Resolved data-transfer and connectivity failures between laboratory analyzers (ACL TOP, AU 480) and hospital systems by working through hardware/driver limitations and configuring WAMP and ACL TOP Elite Pro environments.
+- Fixed reporting and data-integrity bugs — including a report time-selection error, incorrect data exports to HHIMS, and a sample-type display issue — and applied a manual fix for a recurring database backup gap.
+- Diagnosed hardware failures (a failing processor fan, unsupported PCI Express drivers) and built out replacement systems, including SSD installs, clean Windows 10 installs, and driver/printer configuration.
+- Ran system demonstrations and staff training (including on the HISBSS system), created user accounts, implemented a WhatsApp integration for a client system, and authored progress reports documenting system and lab customizations.
 
-- Monetization Platform Development: Designed and developed a software solution to optimize overall production using Java and MySQL, resulting in increased efficiency.
-- PHP Web Application Development: Created a PHP-based web application to process timing & planning, delivering increased engagement.
-- Web Application Development for Planning: Built a web application using C#, ASP.NET, and MySQL to streamline planning processes, enabling enhanced decision making.
-- Supported the planning team in coordinating and executing daily production schedules.
-- Assisted in monitoring workflow and ensuring tasks were completed on time.
-- Collaborated with cross-functional teams to streamline planning processes.
-- Maintained and updated planning documentation and reports.
+### Co-Founder & Lead Developer — GrayNode DevOps / NerdTech Labs
+2025 – Present
+- Direct technical architecture and product strategy across the studio's software products, taking solutions from concept through market-ready release.
+- Engineered an LLM-powered FAQ chatbot for the company website, automating client inquiry handling and reducing response times for common support questions.
+- Drive a cross-functional engineering culture focused on system reliability and continuous improvement.
 
----
+### Software Developer & System Automation — r-pac Printcare Lanka (Pvt) Ltd
+Jan 2023 – Nov 2024
+- Engineered a Java/MySQL production optimization system that automated workflow coordination and reduced daily production bottlenecks.
+- Built planning and decision-support web applications in C#, ASP.NET, and PHP to speed up production scheduling decisions.
+- Partnered with cross-functional teams to monitor digital printing workflows and streamline operational procedures.
 
-### Freelancer
-Platform: Fiverr
-Duration: 2022 – Present
+### Freelance Full-Stack Developer — Fiverr & Independent Clients
+2022 – Present
+- Designed, built, and deployed full-stack platforms for clients across e-commerce, distribution, and logistics domains, including ERP/POS systems, B2B distribution tools, and manufacturing-to-delivery ecosystems.
+- Implemented secure backend systems and responsive UI/UX for order management, inventory, and service workflows.
+- Owned complete project lifecycles — from client requirements and wireframes through deployment — maintaining clean, performant code.
 
-- Web Development: Successfully created and launched multiple WordPress and Shopify sites, demonstrating expertise in content management systems and e-commerce platforms.
-- UI/UX Design: Designed and developed wireframes from client requests, and created accessible, responsive, and functional user interfaces to ensure a seamless user experience across various devices.
-- Customer Service: Provided exceptional customer service, processing over 50 customer orders and payments per shift in a timely and friendly manner.
-- Digital Marketing: Contributed to SEO and digital marketing projects, assisting in the development and implementation of strategies to drive brand awareness and engagement.
-- Social Media Management: Created and managed social media content, resulting in increased brand visibility and audience engagement.
+## SELECTED ENGINEERING PROJECTS
 
----
+### 1. NexusTopUp Engine — High-Concurrency Payment Automation Gateway
+Stack: Node.js, TypeScript, Fastify, Redis, BullMQ, Redlock, Docker, Prometheus, Grafana
+- Engineered a high-concurrency gaming top-up microservice, cutting execution latency from 8.0s to under 1.5s using warm session caching (12h TTL) and connection pooling.
+- Implemented Redlock-based distributed locking across Redis to prevent race conditions and double-spending during asynchronous SMS payment verification.
+- Automated 2FA via dynamic TOTP generation from secret seed keys, plus automated account-balance failover.
+- Instrumented the service with Prometheus/Grafana dashboards for P95 latency and queue depth, with Telegram failover alerts.
 
-### Web Developer – Colombo Law Society Web Application
-Type: Freelance / Client Project
+### 2. TechMart Enterprise E-Commerce Platform v2.0
+Stack: Jakarta EE 10, Java 21, EJB, JMS, JPA/Hibernate, Payara Server, JSF, MySQL
+- Architected a multi-tier enterprise EAR application applying Domain-Driven Design, using stateful EJBs for shopping-cart state, stateless beans for transaction facades, and singleton beans for metrics aggregation.
+- Designed the system for 10,000+ concurrent user loads through Jakarta EE component pooling and layered service boundaries.
+- Built async checkout workflows with JMS/Message-Driven Beans for inventory synchronization and notification dispatch.
 
-- Designed and developed a full-featured web application for the Colombo Law Society, including membership management, payment handling, and notification features.
-- Implemented user authentication, admin dashboards, and subscription renewal flows.
+### 3. Enterprise Pharmacy Management System & POS ERP
+Stack: Laravel 12, PHP 8.3, MySQL, Laravel Sanctum, Bootstrap 5, DataTables
+- Built a multi-branch pharmacy ERP/POS with lot/batch tracking, automated expiry alerts, and safety reorder thresholds.
+- Secured OPD (outpatient) integration with Laravel Sanctum bearer-token authentication.
+- Implemented UUID idempotency keys (X-Idempotency-Key) to prevent duplicate prescription orders during network failures, alongside purchase orders, goods-received notes, and multi-branch stock reconciliation.
 
----
+### 4. ShadowTopUp — Gaming E-Commerce & B2B Reseller Platform
+Stack: Next.js 16 (App Router), React 19, TypeScript, Supabase (PostgreSQL), Vercel
+- Built a high-volume gaming top-up platform supporting a 3-tier B2B pricing model (Normal / Silver Reseller / Gold Wholesale) with server-side margin enforcement.
+- Implemented sub-second player UID verification using external API caching plus Redis and browser-memory caching layers.
+- Applied PostgreSQL Row-Level Security for multi-tenant data isolation across reseller accounts.
 
-### Android App Developer – Personal Health & Fitness App
-Type: Personal Project
-
-- Designed a user-level Android app focused on physical fitness tracking and supplement browsing.
-- Integrated the PayHere payment gateway for secure supplement purchases.
-- Included features like workout tracking, product catalog, and order history.
-
----
-
-### Android App Developer – Heavy Machinery Rental App
-Type: Client Project
-
-- Developed a user-level Android app that allows individuals to browse and rent heavy machinery.
-- Integrated the PayHere payment gateway to handle rental payments.
-- Included features like equipment listings, rental request forms, and payment confirmation.
-
+### 5. Additional Key Projects
+- Enterprise Distributed Auction System: Jakarta EE real-time bidding platform with JMS/MDB async processing, concurrent bid-spike handling, and anti-sniping validation.
+- Recruiter RAG Bot: Retrieval-augmented recruiter assistant using LangChain, Pinecone, HuggingFace Embeddings, and Groq inference.
 
 ## EDUCATION
+- BSc (Hons) in Software Engineering — Second Upper Division, Birmingham City University, UK (delivered via Java Institute for Advanced Technology)
+- Professional Higher Diploma in Software Engineering — Skills & Educational Group Awards, UK, 2025
+- Professional Diploma in Software Engineering — Skills & Educational Group Awards, UK, 2024
+- G.C.E. Ordinary Level (2018) & Advanced Level, Mathematics Stream (2021) — Maliyadeva College
 
-### Bachelor of Science (Hons) in Software Engineering
-Institution: Birmingham City University – UK (via Java Institute for Advanced Technology)
-Year: 2025
-Status: Degree completed – Final transcript pending
+## CERTIFICATIONS & TRAINING (2026)
+- Python for Data Science & Machine Learning Bootcamp
+- Machine Learning A–Z (Python & R)
+- Deep Learning A–Z (Neural Networks, ChatGPT)
+- The AI Engineer Course
+- Complete Ethical Hacking Bootcamp
 
-### G.C.E. (A/L)
-Institution: Maliyadeva College
-Year: 2021
-Subjects & Results:
-  - Combined Maths: S
-  - Physics: S
-  - ICT: C
-  - English: B
-
-### G.C.E. (O/L)
-Institution: Maliyadeva College
-Year: 2018
-
-
-## SKILLS
-
-### Programming Languages & Frameworks
-- C#, .NET, Java, PHP, JavaScript, HTML, CSS, SQL
-- Node.js, Express, React, jQuery, React Native
-- Python, Flutter, Arduino
-- MongoDB, Firebase, SQLite
-- Laravel, Spring Boot, Android
-
-### Website Builders
-- WordPress, Shopify, WooCommerce
-
-### CSS Frameworks
-- Bootstrap, Tailwind CSS, Semantic UI
-
-### IDEs & Tools
-- Visual Studio, NetBeans, Android Studio, IntelliJ IDEA, Arduino IDE, VS Code
-
-
-## EXTRA SKILLS
-
-### Artificial Intelligence
-- Practical knowledge of AI fundamentals including machine learning concepts, data preprocessing, and model evaluation.
-- Familiar with supervised and unsupervised learning techniques and their real-world applications.
-- Hands-on experience using Python-based AI/ML libraries (NumPy, Pandas, Scikit-learn) for data analysis and model development.
-- Understanding of ethical considerations in AI, including data privacy, bias, and responsible AI usage.
-
-### Ethical Hacking
-- Knowledge of ethical hacking principles, cybersecurity fundamentals, and penetration testing methodologies.
-- Familiar with common security vulnerabilities (OWASP Top 10) and basic exploitation techniques.
-- Understanding of network security, system vulnerabilities, and risk assessment.
-- Awareness of legal and ethical guidelines in cybersecurity and penetration testing.
-
-
-## LANGUAGES
-- Sinhala
-- English
-
-
-## EXTRA-CURRICULAR ACTIVITIES
-- Senior Prefect – Maliyadeva College, 2019–2020
-- School Cadet Corps Member – 2015–2021
-- Participated in 3 Assessment Camps
-- Participated in 2 Herman Loos Challenge Trophy Camps
-- All-Island Western Music Choir Competition – First Place
-
-
-## PERSONAL DETAILS
-Full Name: Abeysinghe Herath Mudiyanselage Dulanja Pabasara Abeysinghe
-Age: 23 years
-Birthday: 22/09/2002
-Gender: Male
-Residence: 316, Sigera Road, Madiwela, Kotte
-Nationality: Sri Lankan
-Marital Status: Single
-
-
-## REFEREES
-
-### Uditha Wijerathne
-Title: Chief Operating Officer
-Company: Star Packaging (Pvt) Ltd.
-Qualifications: B.SC(Eng.)Hons, ACMA, CGMA, ACCA(Affiliate), MBA(PIM-SJP), AMIESL
-Phone: +94 76 386 9455
-Email: uditha@starpackaging.lk
-
-### Kunchana Samarakoon
-Title: Attorney-at-law
-Qualifications: MBA (University of Bedfordshire – UK), LL.M (University of Staffordshire – UK), LL.B (Hons.) (Sri Lanka)
-Phone: +94 71 192 3531
-Email: kunchana1993@gmail.com
+## ADDITIONAL
+- AI Educational Content Creator — Dula AI (Nov 2025 – Present)
+- Publish structured learning roadmaps on Data Science, Machine Learning, and LLMs across YouTube and TikTok.

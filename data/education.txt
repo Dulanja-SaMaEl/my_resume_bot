@@ -1,110 +1,35 @@
-================================================================================
-  EDUCATION -- Dulanja Pabasara Abeysinghe
-  Full Stack Software Engineer | AI/ML Content Creator | Ethical Hacking Learner
-================================================================================
+# EDUCATION & CERTIFICATIONS — DULANJA ABEYSINGHE
+Software Engineer — Backend & Full-Stack Development
 
-Last Updated: 2025
-Contact: 076 591 7189 | Location: Kotte, Sri Lanka
+## HIGHER EDUCATION
 
---------------------------------------------------------------------------------
-  HIGHER EDUCATION
---------------------------------------------------------------------------------
+### BSc (Hons) in Software Engineering — Second Upper Division
+- Awarding Institution: Birmingham City University, United Kingdom
+- Delivery Partner: Java Institute for Advanced Technology, Sri Lanka
+- Coverage: Enterprise Software Architecture, Distributed Systems, Database Systems, Object-Oriented Design, High-Concurrency Engineering.
 
-  Degree         : Bachelor of Science (Honours) in Software Engineering
-  Institution    : Birmingham City University -- United Kingdom
-                   (Delivered via Java Institute for Advanced Technology,
-                    Sri Lanka)
-  Year           : 2025
-  Status         : Degree Completed -- Final Transcript Pending
+### Professional Higher Diploma in Software Engineering
+- Awarding Body: Skills & Educational Group Awards, UK (2025)
 
-  About the Programme:
-    A rigorous, internationally accredited software engineering programme
-    combining theoretical foundations with practical application. Covered
-    core areas including software design and architecture, database systems,
-    object-oriented programming, web technologies, mobile development,
-    and software project management.
+### Professional Diploma in Software Engineering
+- Awarding Body: Skills & Educational Group Awards, UK (2024)
 
-  Notable Focus Areas:
-    * Software Engineering Principles & Methodologies
-    * Object-Oriented Design (Java, C#)
-    * Database Design & Administration
-    * Web Application Development
-    * Mobile Application Development (Android)
-    * Software Testing & Quality Assurance
-    * Agile & Scrum Project Management
-    * Final Year Research & Development Project
+## SECONDARY EDUCATION
 
---------------------------------------------------------------------------------
-  SECONDARY EDUCATION
---------------------------------------------------------------------------------
+### G.C.E. Advanced Level (A/L) — 2021
+- School: Maliyadeva College, Kurunegala
+- Stream: Mathematics Stream (Physical Science & ICT)
 
-  Qualification  : G.C.E. Advanced Level (A/L)
-  Institution    : Maliyadeva College
-  Year           : 2021
-  Stream         : Physical Science with ICT
+### G.C.E. Ordinary Level (O/L) — 2018
+- School: Maliyadeva College, Kurunegala
 
-  Subject Results:
-  +---------------------+--------+
-  | Subject             | Grade  |
-  +---------------------+--------+
-  | Combined Maths      |  S     |
-  | Physics             |  S     |
-  | ICT                 |  C     |
-  | English             |  B     |
-  +---------------------+--------+
+## CERTIFICATIONS & TECHNICAL TRAINING (2026)
+- Python for Data Science & Machine Learning Bootcamp
+- Machine Learning A–Z (Python & R)
+- Deep Learning A–Z (Neural Networks, ChatGPT)
+- The AI Engineer Course
+- Complete Ethical Hacking Bootcamp
 
-  Qualification  : G.C.E. Ordinary Level (O/L)
-  Institution    : Maliyadeva College
-  Year           : 2018
-
---------------------------------------------------------------------------------
-  SELF-DIRECTED LEARNING & CONTINUOUS EDUCATION
---------------------------------------------------------------------------------
-
-  In addition to formal qualifications, a strong commitment to continuous
-  self-improvement has driven learning across several emerging disciplines:
-
-  Artificial Intelligence & Machine Learning:
-    * Practical study of machine learning fundamentals, data preprocessing,
-      supervised and unsupervised learning algorithms, and model evaluation.
-    * Hands-on experience with Python AI/ML libraries:
-      NumPy, Pandas, and Scikit-learn.
-    * Study of ethical considerations in AI including data privacy, bias,
-      and responsible AI deployment.
-
-  Cybersecurity & Ethical Hacking:
-    * Self-directed study of ethical hacking principles and penetration
-      testing methodologies.
-    * Study of the OWASP Top 10 vulnerabilities and common exploitation
-      techniques.
-    * Understanding of network security, risk assessment, and legal/ethical
-      guidelines in cybersecurity.
-
-  Full Stack & Modern Web Technologies:
-    * Ongoing learning of modern frameworks: React, Node.js, Tailwind CSS,
-      Flutter, and Spring Boot.
-    * Practical project-based learning through freelance work and personal
-      projects.
-
---------------------------------------------------------------------------------
-  EXTRACURRICULAR ACHIEVEMENTS (SCHOOL YEARS)
---------------------------------------------------------------------------------
-
-  * Senior Prefect, Maliyadeva College (2019-2020)
-      Leadership role responsible for maintaining school discipline,
-      mentoring junior students, and coordinating school events.
-
-  * School Cadet Corps Member (2015-2021)
-      Six years of dedicated service in the cadet programme, developing
-      discipline, leadership, and teamwork.
-      - Participated in 3 Assessment Camps
-      - Participated in 2 Herman Loos Challenge Trophy Camps
-
-  * All-Island Western Music Choir Competition -- First Place
-      Represented Maliyadeva College in the national-level competition
-      and achieved first place, demonstrating musical talent and
-      collaborative performance skills.
-
---------------------------------------------------------------------------------
-  END OF EDUCATION FILE
-================================================================================
+## CONTENT CREATION & COMMUNITY
+- AI Educational Content Creator — Dula AI (Nov 2025 – Present)
+- Producing structured learning roadmaps on Data Science, Machine Learning, and LLMs across YouTube and TikTok.

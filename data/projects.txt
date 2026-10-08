@@ -1,164 +1,51 @@
-================================================================================
-  PROJECTS -- Dulanja Pabasara Abeysinghe
-  Full Stack Software Engineer | AI/ML Enthusiast | Ethical Hacking Learner
-================================================================================
+# SELECTED PROJECTS — DULANJA ABEYSINGHE
+Software Engineer — Backend & Full-Stack Development
 
-Last Updated: 2025
-Contact: 076 591 7189 | Location: Kotte, Sri Lanka
+## [01] NexusTopUp Engine — High-Concurrency Payment Automation Gateway
+- Type: Microservice / Payment Automation Engine
+- Tech Stack: Node.js, TypeScript, Fastify, Redis, BullMQ, Redlock, Docker, Prometheus, Grafana
+- Core Achievements:
+  * Engineered a high-concurrency gaming top-up microservice, reducing execution latency from 8.0s to under 1.5s using warm session caching (12h TTL) and connection pooling.
+  * Implemented Redlock-based distributed locking across Redis to eliminate race conditions and double-spending during asynchronous SMS payment verification.
+  * Automated 2FA via dynamic TOTP generation from secret seed keys, plus automated account-balance failover.
+  * Instrumented service with Prometheus/Grafana dashboards tracking P95 latency and queue depth, paired with automated Telegram failover alerts.
 
---------------------------------------------------------------------------------
-  PROFESSIONAL PROJECTS
---------------------------------------------------------------------------------
+## [02] TechMart Enterprise E-Commerce Platform v2.0
+- Type: Multi-Tier Enterprise Application
+- Tech Stack: Jakarta EE 10, Java 21, EJB, JMS, JPA/Hibernate, Payara Server, JSF, MySQL
+- Core Achievements:
+  * Architected a multi-tier enterprise EAR application applying Domain-Driven Design (DDD).
+  * Designed with stateful EJBs for shopping-cart state, stateless beans for transaction facades, and singleton beans for metrics aggregation.
+  * Engineered to handle 10,000+ concurrent user loads using Jakarta EE component pooling and layered service boundaries.
+  * Implemented asynchronous checkout workflows using JMS and Message-Driven Beans (MDB) for inventory synchronization and immediate notification dispatch.
 
-[01] MONETIZATION PLATFORM -- R-Pac (2023-2024)
--------------------------------------------------
-  Type        : Enterprise Software
-  Tech Stack  : Java, MySQL
-  Role        : Lead Developer
-  Description :
-    Designed and developed a software solution to optimize overall production
-    output at R-Pac. The platform provided real-time monitoring of production
-    metrics, enabling management to identify inefficiencies and take corrective
-    action swiftly. Resulted in measurable improvements in operational
-    efficiency across departments.
+## [03] Enterprise Pharmacy Management System & POS ERP
+- Type: Enterprise ERP / Healthcare POS System
+- Tech Stack: Laravel 12, PHP 8.3, MySQL, Laravel Sanctum, Bootstrap 5, DataTables
+- Core Achievements:
+  * Built a multi-branch pharmacy ERP/POS system featuring lot/batch tracking, automated expiry alerts, and safety reorder thresholds.
+  * Secured Outpatient Department (OPD) integration with Laravel Sanctum bearer-token authentication.
+  * Implemented UUID idempotency keys (`X-Idempotency-Key`) to prevent duplicate prescription orders during network failures.
+  * Created purchase order flows, goods-received notes (GRN), and multi-branch stock reconciliation.
 
-  Key Features:
-    * Real-time production monitoring dashboard
-    * Data-driven efficiency reports
-    * MySQL-backed persistent storage
-    * Role-based access for management and floor staff
+## [04] ShadowTopUp — Gaming E-Commerce & B2B Reseller Platform
+- Type: E-Commerce & B2B Reseller Platform
+- Tech Stack: Next.js 16 (App Router), React 19, TypeScript, Supabase (PostgreSQL), Vercel
+- Core Achievements:
+  * Built a high-volume gaming top-up platform supporting a 3-tier B2B pricing model (Normal / Silver Reseller / Gold Wholesale) with strict server-side margin enforcement.
+  * Implemented sub-second player UID verification using external API caching plus Redis and browser-memory caching layers.
+  * Applied PostgreSQL Row-Level Security (RLS) for multi-tenant data isolation across reseller accounts.
 
---------------------------------------------------------------------------------
+## [05] Enterprise Distributed Auction System
+- Type: Real-Time Bidding Platform
+- Tech Stack: Jakarta EE, Java, JMS/Message-Driven Beans, WebSockets, MySQL
+- Core Achievements:
+  * Real-time distributed bidding platform with JMS/MDB asynchronous processing.
+  * Concurrent bid-spike handling and anti-sniping validation ensuring fair auction finality under high burst traffic.
 
-[02] PHP TIMING & PLANNING WEB APPLICATION -- R-Pac (2023-2024)
-----------------------------------------------------------------
-  Type        : Internal Web Application
-  Tech Stack  : PHP, MySQL, HTML, CSS
-  Role        : Developer
-  Description :
-    Developed a PHP-based web application to handle production timing and
-    planning workflows. The application streamlined scheduling operations,
-    delivered increased team engagement, and reduced manual planning overhead.
-
-  Key Features:
-    * Schedule management and visualization
-    * Real-time task tracking
-    * Reporting and export capabilities
-
---------------------------------------------------------------------------------
-
-[03] PLANNING WEB APPLICATION -- R-Pac (2023-2024)
-----------------------------------------------------
-  Type        : Internal Web Application
-  Tech Stack  : C#, ASP.NET, MySQL
-  Role        : Developer
-  Description :
-    Built a comprehensive web application to streamline production planning
-    processes. Enhanced decision-making capabilities for the planning team
-    through better data visibility, automated workflows, and collaborative
-    tooling.
-
-  Key Features:
-    * Workflow automation for planning tasks
-    * Cross-departmental collaboration tools
-    * Documentation and report management
-    * Decision-support dashboards
-
---------------------------------------------------------------------------------
-
-[04] COLOMBO LAW SOCIETY WEB APPLICATION -- Freelance Client Project
----------------------------------------------------------------------
-  Type        : Full-Featured Web Application
-  Tech Stack  : (Full Stack -- Web Technologies)
-  Role        : Lead Full Stack Developer
-  Description :
-    Designed and developed a full-featured web application for the Colombo
-    Law Society. The system manages memberships, handles payments, and delivers
-    automated notifications to members. Includes a robust admin portal for
-    society management.
-
-  Key Features:
-    * Membership registration and management
-    * Payment handling and subscription renewal flows
-    * User authentication and access control
-    * Admin dashboard with analytics
-    * Automated notification system
-
---------------------------------------------------------------------------------
-
-  PERSONAL PROJECTS
---------------------------------------------------------------------------------
-
-[05] HEALTH & FITNESS ANDROID APPLICATION -- Personal Project
---------------------------------------------------------------
-  Type        : Android Mobile Application
-  Tech Stack  : Java, Android SDK, PayHere Payment Gateway
-  Role        : Solo Developer & Designer
-  Description :
-    Designed and built a user-facing Android application focused on physical
-    fitness tracking and supplement browsing. Integrated PayHere for secure
-    in-app purchases, providing a seamless e-commerce experience within a
-    health and wellness context.
-
-  Key Features:
-    * Workout tracking and progress logging
-    * Supplement product catalog
-    * Order history and management
-    * PayHere payment gateway integration
-    * Clean, user-friendly UI/UX
-
---------------------------------------------------------------------------------
-
-[06] HEAVY MACHINERY RENTAL ANDROID APPLICATION -- Client Project
-------------------------------------------------------------------
-  Type        : Android Mobile Application
-  Tech Stack  : Java, Android SDK, PayHere Payment Gateway
-  Role        : Lead Android Developer
-  Description :
-    Developed a user-facing Android application enabling individuals and
-    businesses to browse and rent heavy machinery. The app handles the full
-    rental lifecycle from browsing to payment confirmation.
-
-  Key Features:
-    * Equipment listings with detailed specs
-    * Rental request and booking forms
-    * PayHere payment gateway for secure transactions
-    * Rental payment confirmation and history
-    * Admin-side equipment management
-
---------------------------------------------------------------------------------
-
-  FREELANCE PROJECTS (Fiverr -- 2022 to Present)
---------------------------------------------------------------------------------
-
-[07] WORDPRESS & SHOPIFY WEBSITES -- Multiple Clients
-------------------------------------------------------
-  Type        : E-Commerce & CMS Websites
-  Tech Stack  : WordPress, Shopify, WooCommerce, Elementor, HTML, CSS
-  Description :
-    Successfully created and launched multiple WordPress and Shopify websites
-    for international clients. Projects ranged from portfolio sites to
-    full e-commerce stores with payment integrations, inventory management,
-    and SEO optimization.
-
-[08] UI/UX DESIGN & WIREFRAMING -- Multiple Clients
-----------------------------------------------------
-  Type        : Design Projects
-  Tools       : Figma, Adobe XD, Bootstrap, Tailwind CSS
-  Description :
-    Designed wireframes from client specifications and translated them into
-    accessible, responsive, and functional user interfaces. Ensured seamless
-    user experience across desktop, tablet, and mobile devices.
-
-[09] DIGITAL MARKETING & SEO -- Multiple Clients
--------------------------------------------------
-  Type        : Digital Marketing
-  Description :
-    Contributed to SEO and digital marketing strategies for various clients.
-    Assisted in content creation, keyword research, on-page optimization, and
-    social media management to increase brand visibility and audience
-    engagement.
-
---------------------------------------------------------------------------------
-  END OF PROJECTS FILE
-================================================================================
+## [06] Recruiter RAG Bot & AI Tools
+- Type: Retrieval-Augmented Generation & Audio AI
+- Tech Stack: LangChain, Pinecone Vector Database, HuggingFace Embeddings, Groq / Gemini, Faster-Whisper
+- Core Achievements:
+  * Recruiter assistant bot answering technical, project, and background queries from vectorized resume data.
+  * Local Sinhala-English speech-to-text transcription engine using Faster-Whisper.

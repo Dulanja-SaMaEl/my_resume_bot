@@ -21,7 +21,8 @@ def ingest_data():
     loader = DirectoryLoader(
         params["data_folder"],
         glob="**/*.txt",
-        loader_cls=TextLoader
+        loader_cls=TextLoader,
+        loader_kwargs={"encoding": "utf-8"}
     )
 
     documents = loader.load()
@@ -60,7 +61,7 @@ def ingest_data():
         index_name=params["index_name"]
     )
 
-    print("✅ Digital Twin knowledge uploaded successfully!")
+    print("[SUCCESS] Digital Twin knowledge uploaded successfully to Pinecone!")
 
 if __name__ == "__main__":
     ingest_data()
